@@ -10,7 +10,16 @@
  * @return {number}
  */
 var largestAltitude = function(gain) {
-    
+    let maxGain = 0;
+    let netGain = 0;
+
+    for(let i=0; i<gain.length; i++){
+        netGain = netGain + gain[i];
+
+        maxGain = Math.max(maxGain, netGain);
+    }
+  
+    return maxGain;
 };
 // @lc code=end
 
